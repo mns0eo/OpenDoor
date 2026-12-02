@@ -10,6 +10,7 @@ const COLS = [
       { href: "/become-a-mentor", label: "Become a Mentor" },
       { href: "/#how-it-works", label: "How it works" },
       { href: "/#categories", label: "Categories" },
+      { href: "/about", label: "About Us" },
     ],
   },
   {

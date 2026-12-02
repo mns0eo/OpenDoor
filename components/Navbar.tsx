@@ -14,6 +14,7 @@ const NAV = [
   { href: "/mentors", label: "Find a Mentor" },
   { href: "/become-a-mentor", label: "Become a Mentor" },
   { href: "/#how-it-works", label: "How it works" },
+  { href: "/about", label: "About" },
 ];
 
 export function Navbar() {
